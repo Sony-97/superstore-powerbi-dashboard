@@ -21,4 +21,5 @@ Key Findings & Recommendations
 Files Included
 
 • sales_project_v1.pbix — Full Power BI Desktop workbook
+
 • https://drive.google.com/file/d/1pwKWqCuqvW-7QiZg2BFUmS7uomsw5fAI/view?usp=sharing — 77-second interactive walkthrough
