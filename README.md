@@ -4,6 +4,7 @@ Superstore Sales & Profitability Dashboard (2014–2017)
 Interactive 2-page Power BI report built on the Kaggle Superstore dataset (9,994 rows) to track sales performance and identify discount-driven profit losses.
 
 Dashboard Preview
+
 superstore_demo.mp4(a demo video) : https://github.com/user-attachments/assets/f4e35713-2423-4794-883b-ce32da774da5 or https://drive.google.com/file/d/1pwKWqCuqvW-7QiZg2BFUmS7uomsw5fAI/view?usp=sharing
 
 
